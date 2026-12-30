@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "腾讯文档 · 逐个下载 CSV",
+  "version": "1.1.0",
+  "description": "自动滚动当前文件夹并逐个下载 CSV，也可以只下载所选文件。保存到下载目录下的「腾讯文档CSV」。",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": { "default_title": "下载当前文件夹或选中的 CSV" },
+  "background": { "service_worker": "background.js" }
+}
